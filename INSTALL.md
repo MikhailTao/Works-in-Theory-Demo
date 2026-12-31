@@ -22,6 +22,18 @@
 - **换电脑或重装？** 保存作品和组合，等保存完成，退出游戏和启动器。按 **Win + R**，输入 `%APPDATA%\Fogport`，按回车。把整个 `BuckLab` 文件夹复制到游戏目录和存档目录以外的安全位置。恢复前请先看 `Guide.md`，避免覆盖现有存档。
 - **遇到拦截或报错？** 不要关闭安全软件。核对下载来源和[发布页][releases]上的完整包校验值。也可以[反馈问题][feedback]。反馈公开可见，请遮住姓名、邮箱、文件路径等私人信息。
 
+## 怎么反馈
+
+1. 在主菜单点「反馈」。写下版本号、你做了什么、原本以为会怎样、实际发生了什么。卡在某一步也可以直接说哪里没看懂。
+2. 点「预览反馈」。如果需要删改，点「返回修改」。确认内容后点「复制预览」。
+3. 点「打开 GitHub 反馈页」，登录后选择模板，按提示粘贴内容，检查后提交。**只复制不会发给我们。**
+
+打不开游戏？直接去[反馈页][feedback]。没有 GitHub 账号？把文字发给邀请你试玩的人也可以。
+
+举个例子，「0.1.0，送料机试车。我一直按住按钮，以为只会出一张，结果出了两张。」如果是建议，说说你希望怎么操作就行。
+
+**反馈是公开的。** 截图请先遮住姓名、邮箱和文件路径。不要上传存档、日志、令牌或密钥。
+
 ## English
 
 **[Download the full Windows x64 demo (0.1.0)][download]** · [All releases][releases]
@@ -41,6 +53,18 @@ Use the same launcher next time. Make a desktop shortcut if you like, and leave 
 - **Offline?** Choose offline play. Opening `versions/1/Works in Theory Demo.exe` directly always starts the bundled 0.1.0. **Opening the game directly skips the file checks.** If the launcher reports damaged files, extract a trusted copy of the full ZIP into a new folder and run the launcher there. Do not bypass the warning by starting the game directly. Use the launcher to return to a newer version. Changes made in an older version won’t merge automatically.
 - **Moving or reinstalling?** Save your work and assemblies, wait for saving to finish, then close the game and launcher. Press **Win + R**, enter `%APPDATA%\Fogport` and press **Enter**. Copy the entire `BuckLab` folder somewhere safe outside the game and save folders. Read `Guide.md` before restoring to avoid overwriting existing saves.
 - **Blocked or stuck?** Keep security protection on. Check the source and the full ZIP checksum on the [release page][releases]. [Report a problem][feedback] without posting personal details or file paths. Reports are public.
+
+### How to send feedback
+
+1. Open **Feedback** on the main menu. Tell us your version, what you tried, what you expected and what happened. Got stuck? Tell us which step was unclear.
+2. Select **Preview feedback**. Use **Edit draft** for changes, then **Copy preview**.
+3. Choose **Open GitHub Issues**, sign in and pick a template. Paste the details into the form, review them and submit. **Copying the preview alone doesn’t send it to us.**
+
+Can’t start the game? [Open the feedback form][feedback] directly. No GitHub account? Send the text to whoever invited you to play.
+
+For example, “In 0.1.0 I held the feeder button down during the trial. I expected one label but got two.” For suggestions, tell us what you’d like to do.
+
+**Issues are public.** Hide names, email addresses and file paths in screenshots. Leave out saves, logs, tokens and keys.
 
 [download]: https://github.com/MikhailTao/Works-in-Theory-Demo/releases/download/v0.1.0/Works-in-Theory-Demo-0.1.0-win-x64.zip
 [releases]: https://github.com/MikhailTao/Works-in-Theory-Demo/releases

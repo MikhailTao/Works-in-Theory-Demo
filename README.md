@@ -14,7 +14,13 @@
 
 [版本说明与校验值](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/tag/v0.1.0) · [反馈问题](https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose)
 
-反馈公开可见。请写明版本、操作步骤和实际结果，遮住个人信息，勿上传日志、存档或密钥。
+### 怎么反馈
+
+1. 在主菜单点「反馈」，写下版本号、操作步骤、预期和实际结果。
+2. 点「预览反馈」，检查后点「复制预览」。**复制不会自动发送。**
+3. 点「打开 GitHub 反馈页」，登录并选择模板，粘贴内容，核对后提交。
+
+GitHub 反馈公开可见。请隐去个人信息，勿附日志、存档或密钥。没有 GitHub 账号？也可以把文字发给邀请你试玩的人。[查看反馈示例](https://github.com/MikhailTao/Works-in-Theory-Demo/blob/main/INSTALL.md#怎么反馈)
 
 ## English
 
@@ -28,4 +34,10 @@ Starting the game directly skips the launcher’s file checks. If the launcher r
 
 [Release notes and checksums](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/tag/v0.1.0) · [Send feedback](https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose)
 
-Issues are public. Include the version, steps and result. Hide personal details and leave out logs, saves and keys.
+### How to send feedback
+
+1. Open **Feedback** on the main menu. Include your version, what you tried, what you expected and what happened.
+2. Select **Preview feedback**, review the text, then select **Copy preview**. **Copying doesn’t send your feedback.**
+3. Select **Open GitHub Issues**, sign in and choose a template. Paste your feedback, check it and submit.
+
+GitHub issues are public. Remove personal details and leave out logs, saves and keys. No GitHub account? Send the text to the person who invited you to play. [See a feedback example](https://github.com/MikhailTao/Works-in-Theory-Demo/blob/main/INSTALL.md#how-to-send-feedback)
