@@ -1,33 +1,31 @@
 # 凑活能用 · Works in Theory
 
-**Windows 试玩版 · Windows Demo**　[版本与下载 / Releases](https://github.com/MikhailTao/Works-in-Theory-Demo/releases) · [反馈 / Feedback](https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose)
+**[直接下载 Windows 64 位完整包（0.1.0）](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/download/v0.1.0/Works-in-Theory-Demo-0.1.0-win-x64.zip)** · [手把手安装教程](https://github.com/MikhailTao/Works-in-Theory-Demo/blob/main/INSTALL.md)
 
-从点亮一盏灯开始，自己接线、调试，试着让送料机按一次只送出一张。遇到故障时，哪条提示帮到了你？哪一步让你不知道该怎么继续？欢迎告诉我们。
+**[Download the full Windows x64 demo (0.1.0)](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/download/v0.1.0/Works-in-Theory-Demo-0.1.0-win-x64.zip)** · [Step-by-step installation guide](https://github.com/MikhailTao/Works-in-Theory-Demo/blob/main/INSTALL.md#english)
 
-## 下载与试玩
+接好灯板，调试送料机。按下按钮只出一张标签，按住不放也能停下来吗？
 
-目前还没有可下载的试玩版。首版发布后，请在 [Releases](https://github.com/MikhailTao/Works-in-Theory-Demo/releases) 选择 Windows 试玩附件。GitHub 自动生成的 **Source code** 压缩包只包含公开说明和反馈模板，无法启动游戏。
+把 ZIP 全部解压到可写的新文件夹。**重装或换电脑时，先别启动。** 先看随包 `Guide.md` 的「备份、重装和恢复」。检查 `%APPDATA%\Fogport\BuckLab`。若目录仍在，保留原目录，备份另放，不合并、不覆盖。只有整个目录丢失时，才在游戏和启动器都关闭的情况下，把备份的整个 `BuckLab` 文件夹复制回 `%APPDATA%\Fogport`。
 
-每版的安装步骤、版本号、存档兼容范围和卸载说明会随版本发布。升级或卸载前，请先退出游戏并备份作品和存档。保留旧版备份，直到确认新版能打开你的作品。
+双击 **WorksInTheoryLauncher.exe**。如果启动器询问是否检查更新，选「否」会记住离线偏好。已保存偏好时可能不会再询问。若先看到「选择存档」，点「预览」核对进度，再选要用的存档。请保留旁边的 versions 文件夹。更新包和 GitHub 的 Source code 归档都无法代替完整包。
 
-## 告诉我们你的体验
+直接打开游戏会跳过启动器的文件校验。如果提示文件损坏，请将来自可信来源的完整包重新解压到新文件夹，不要直接运行游戏来绕过提示。
 
-[提交反馈](https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose)时，请写明试玩版本、你做了什么、期待什么，以及实际发生了什么。建议和体验感受也欢迎。
+[版本说明与校验值](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/tag/v0.1.0) · [反馈问题](https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose)
 
-**所有人都能看到这里的反馈和附件。** 请遮挡个人信息，勿上传原始日志、存档、账号、密钥或含用户名的文件路径。没有 GitHub 账号也可以把去除个人信息的文字交给邀请你试玩的人。
+反馈公开可见。请写明版本、操作步骤和实际结果，遮住个人信息，勿上传日志、存档或密钥。
 
----
+## English
 
-## Play the Windows demo
+Wire up the lamp board and tune the feeder to deliver one label per press. Can you make it stop even when you hold the button down?
 
-Wire up a lamp, then see if you can get a feeder to deliver exactly one sheet per press. Which clue helped you fix a fault? Where did you get stuck?
+Extract the entire ZIP to a new writable folder. **Reinstalling or moving to another PC? Wait before launching.** Read “Back up, reinstall and restore” in the bundled `Guide.md`. Check `%APPDATA%\Fogport\BuckLab`. If it exists, leave it in place. Keep the backup separate without merging or overwriting either folder. Only if the entire folder is missing, keep the game and launcher closed and copy the whole backed-up `BuckLab` folder into `%APPDATA%\Fogport`.
 
-**No playable build is available yet.** Once the first build is ready, look for the Windows attachment under [Releases](https://github.com/MikhailTao/Works-in-Theory-Demo/releases). GitHub’s automatic **Source code** archives contain only public documentation and feedback templates.
+Double-click **WorksInTheoryLauncher.exe**. If asked about updates, choose **No** to stay offline. The launcher remembers your choice and may skip the prompt next time. If **Choose a save** appears, use **Preview** to check your progress before selecting a save. Keep the versions folder beside the launcher. Use the full download above for installation. The update ZIP and GitHub’s Source code archives serve other purposes.
 
-Each release will list its version, installation steps, save compatibility and uninstall instructions. Quit the game and back up your projects and saves before updating or uninstalling. Keep the backup until you’ve opened your projects in the new version.
+Starting the game directly skips the launcher’s file checks. If the launcher reports damaged files, extract the full ZIP from a trusted source into a new folder. Don’t start the game directly to bypass the warning.
 
-## Share feedback
+[Release notes and checksums](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/tag/v0.1.0) · [Send feedback](https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose)
 
-[Open an issue](https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose) with your demo version, what you tried, what you expected and what happened. Suggestions and first impressions are welcome.
-
-**Issues and attachments are public.** Redact personal details. Leave out raw logs, saves, account details, secrets and paths that include usernames. Without a GitHub account, you can send a redacted description to the person who invited you.
+Issues are public. Include the version, steps and result. Hide personal details and leave out logs, saves and keys.
