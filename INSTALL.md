@@ -4,32 +4,43 @@
 
 ## 中文
 
-**[下载 Windows 64 位试玩版 0.1.2][download]** · [版本说明和校验值][version] · [所有版本][releases] · [反馈][feedback]
+**[下载 Windows 64 位试玩版 0.1.3][download]** · [版本说明和校验值][version] · [所有版本][releases] · [反馈][feedback]
 
 ### 安装和启动
 
-1. 下载上面的完整 ZIP。无需注册 GitHub 账号。若从发布页下载，请选 `Works-in-Theory-Demo-0.1.2-win-x64.zip`。其余更新文件和源码归档不能单独安装游戏。
+1. 下载上面的完整 ZIP。无需注册 GitHub 账号。若从发布页下载，请选 `Works-in-Theory-Demo-0.1.3-win-x64.zip`。其余更新文件和源码归档不能单独安装游戏。
 2. 右键点击 ZIP，选择「全部提取」，解压到一个你有写入权限的新文件夹。保留全部内容，包括 `versions` 文件夹。
 3. 打开解压后的文件夹，双击 **`WorksInTheoryLauncher.exe`**。请勿在压缩包内运行。若要创建快捷方式，请指向这个启动器。
 4. 在主菜单的「设置」里选择语言、窗口模式和分辨率。可以离线玩。若出现「选择存档」，先核对进度再选择。
 
 ### 第一次玩
 
-选「开始工作」进入教学，已有进度选「继续工作」。从电源端子拖线到灯泡端子，接好回路后点「试运行」。对照画布上的目标检查读数，达标后点「交付」。遇到困难可以用顶栏的提示和百科。
+选「开始工作」进入教学，已有进度选「继续工作」。练习时依次点击两个端子接线，想再试一次，就在教学画布按 Esc 选择「重看练习」。回到主图，从电源端子拖线到灯泡端子，接好回路后点「试运行」。对照画布上的目标检查读数，达标后点「交付」。遇到困难可以用顶栏的提示和百科。
 
 想直接设计电路？选「自由实验」，展开分类或搜索元件和模块。自由实验不会推进教学。
 
-### 更新
+在「自由实验」里打开「示例」→「PWM 驱动 NMOS」。双击 P1 修改占空比，点下方波形，对比栅源电压 Vgs 和 R1 电流。Q1 导通时会拉低栅极电压。
 
-- **使用 0.1.2 完整包**　开启更新检查后，下次从启动器进入游戏时会检查新版本。可以在游戏内确认下载、查看进度或稍后再试。下载核验完成后，保存进度再选「重启游戏并安装」。下载完成后选「稍后」，下次需重新下载。
-- **使用 0.1.0 或 0.1.1 的启动器**　启用检查后，更新提示可能在游戏启动前出现。旧启动器只更新游戏。想使用游戏内更新界面，请把新版完整包解压到新文件夹，改用其中的启动器。
-- **不想联网**　首次询问时选「暂不开启」。也可以日后下载完整包手动升级。升级前先备份，核对进度和图纸后再处理旧目录。
+试用互补 PWM 时，选同一组、同一相的上管和下管输出，分别接探头。调大死区，观察两路同时为低电平的时间如何变化。游戏里的 PWM 输出逻辑信号，不能直接给 NMOS 的栅极提供电压。
+
+### 更新到 0.1.3
+
+1. 保存图纸并退出游戏。首次升级前，按下方说明留一份独立备份。
+2. 从 0.1.0、0.1.1 或 0.1.2 升级时，原启动器可以下载兼容更新。想换用新版启动器，请下载本页的完整 ZIP，解压到新文件夹，更新桌面快捷方式。不要把两版文件混在同一目录。
+3. 用以前游玩时的 Windows 账户打开游戏。首次迁移时，游戏会先将旧档备份到 `%APPDATA%\WorksInTheory\Migration\Demo`，再复制到新位置。打开存档，检查进度、图纸和装配。确认无误前保留原目录和备份。旧版游戏不会看到你在新版里所做的更改。
+
+新版启动器支持游戏内更新。开启检查后，下次从启动器进入游戏时会检查新版本。确认下载并等待核验，保存进度后再选「重启游戏并安装」。想离线玩可以选「暂不开启」。旧启动器可能在进入游戏前询问，仍按原有偏好检查更新。要让游戏里的新设置生效，请从新版完整包启动。更新文件由启动器自动选择，无需手动下载或解压。
 
 ### 备份和换电脑
 
-退出游戏和启动器。在 Windows 文件资源管理器地址栏输入 `%APPDATA%`，打开 `Fogport`，将整个 `BuckLab` 文件夹复制到安装目录和存档目录之外。这是 0.1.2 及更早版本使用的存档位置。只复制游戏文件夹不会带走进度。
+退出游戏和启动器，在 Windows 文件资源管理器地址栏输入 `%APPDATA%`。将对应的整个存档文件夹（含隐藏文件）复制到安装目录和存档目录之外。
 
-换电脑时，在目标 Windows 账户下将备份还原到相同位置。若那里已有存档，先分别备份，不要直接合并或覆盖。打开游戏核对进度、图纸和装配。详见完整包中的 `Guide.md`。
+| 试玩版本 | 存档文件夹 |
+| --- | --- |
+| 0.1.3 | `WorksInTheory\Demo` |
+| 0.1.2 及更早版本 | [查看旧版存档位置](https://github.com/MikhailTao/Works-in-Theory-Demo/blob/fa13b4ab380f8651ce9cf78a207664be88b40f55/INSTALL.md#备份和换电脑) |
+
+换电脑时，在新电脑首次启动游戏前，将备份放回对应版本的相对位置。旧档请放回旧位置，让新版游戏处理迁移。若目标已有存档，先分别备份，不要覆盖或合并。只复制游戏安装文件夹不会带走进度。
 
 ### 常见问题
 
@@ -41,36 +52,47 @@
 
 打开 [GitHub 反馈页][feedback]，登录后选择模板。写明游戏版本、出现问题的步骤、预期结果和实际结果。也可以从主菜单右下角的 **?** 打开反馈页，点「预览反馈」，确认后复制到 GitHub 提交。只复制不会发送。
 
-例如，「在 0.1.2 的自由实验里搜索 LED，清空搜索后分类列表没有恢复。」截图请遮住姓名、邮箱和文件路径。反馈公开可见，不要上传存档、日志、令牌或密钥。
+例如，「在 0.1.3 的自由实验里搜索 LED，清空搜索后分类列表没有恢复。」截图请遮住姓名、邮箱和文件路径。反馈公开可见，不要上传存档、日志、令牌或密钥。
 
 ## English
 
-**[Download the Windows x64 demo 0.1.2][download]** · [Release notes and checksums][version] · [All releases][releases] · [Feedback][feedback]
+**[Download the Windows x64 demo 0.1.3][download]** · [Release notes and checksums][version] · [All releases][releases] · [Feedback][feedback]
 
 ### Install and launch
 
-1. Download the full ZIP above. No GitHub account is required. On the release page, choose `Works-in-Theory-Demo-0.1.2-win-x64.zip`. The update files and source archives aren’t standalone installers.
+1. Download the full ZIP above. No GitHub account is required. On the release page, choose `Works-in-Theory-Demo-0.1.3-win-x64.zip`. The update files and source archives aren’t standalone installers.
 2. Right-click the ZIP, select **Extract All** and choose a new folder you can write to. Keep all the contents together, including the `versions` folder.
 3. Open the extracted folder and double-click **`WorksInTheoryLauncher.exe`**. Don’t run it inside the ZIP. Point any shortcuts to this launcher.
 4. Open **Settings** in the main menu to choose your language, window mode and resolution. You can play offline. If **Choose a save** appears, check the progress before selecting a save.
 
 ### First session
 
-Select **Start work** for the tutorial or **Continue work** to resume. Drag a wire from a supply terminal to a lamp terminal. Once the circuit is complete, select **Test run**. Compare your readings with the targets on the canvas and select **Deliver** when they match. Hints and reference pages are on the top toolbar.
+Select **Start work** for the tutorial or **Continue work** to resume. In practice, click the two terminals in turn to connect them. On the tutorial canvas, press Esc and select **Review practice** to try again. On the main drawing, drag a wire from a supply terminal to a lamp terminal. Once the circuit is complete, select **Test run**. Compare your readings with the targets on the canvas and select **Deliver** when they match. Hints and reference pages are on the top toolbar.
 
 Want to build your own circuit? Choose **Sandbox** and browse the categories or search for parts and modules. Sandbox doesn’t advance the tutorial.
 
-### Updates
+In **Sandbox**, open **Demos** → **PWM to NMOS**. Double-click P1 to change the duty cycle. Select the waveform below to compare gate-to-source voltage (Vgs) with current through R1. When Q1 turns on, it pulls the gate voltage down.
 
-- **Full 0.1.2 ZIP** — Enable update checks to check for new versions the next time you start through the launcher. In the game, you can confirm the download, follow progress or wait until later. After verification, save your progress and select **Restart game and install**. If you choose **Later** after downloading, you’ll need to download again.
-- **0.1.0 or 0.1.1 launcher** — If checks are enabled, the prompt may appear before the game opens. Older launchers update only the game. For in-game updates, extract the new full ZIP to a fresh folder and use the included launcher.
-- **Offline play** — Choose **Not now** when first asked. You can download the full ZIP later to update manually. Back up first and check your progress and drawings before removing any old folder.
+To try complementary PWM, probe the high-side and low-side outputs of the same group and phase separately. Increase the dead time and watch how long both outputs stay low. A PWM logic signal can’t supply gate voltage directly to an NMOS in the game.
+
+### Update to 0.1.3
+
+1. Save your drawings and close the game. Before upgrading for the first time, make a separate backup as described below.
+2. If you’re on 0.1.0, 0.1.1 or 0.1.2, your existing launcher can download a compatible update. To switch to the new launcher, download the full ZIP above, extract it to a fresh folder and update your shortcuts. Keep the two installations separate.
+3. Open the game under the same Windows account you used before. On first migration, the game backs up your previous demo saves in `%APPDATA%\WorksInTheory\Migration\Demo` before copying them to the new location. Check your progress, drawings and assembly. Keep the original folder and backup until you’ve confirmed everything is there. Changes made in the new game won’t appear in older versions.
+
+The new launcher supports in-game updates. Enable checks to look for new versions the next time you start through the launcher. Confirm the download, wait for verification and save before selecting **Restart game and install**. Choose **Not now** to play offline. Older launchers may prompt before the game opens and still use their original update preferences. To use the new in-game setting, start the launcher from the new full ZIP after extraction. The launcher selects the right update files for you. You don’t need to download or extract them manually.
 
 ### Backups and moving to another PC
 
-Close the game and launcher. Enter `%APPDATA%` in the Windows File Explorer address bar, open `Fogport` and copy the entire `BuckLab` folder somewhere outside the installation and save folders. This is the save location for 0.1.2 and earlier. Copying the game folder alone won’t transfer progress.
+Close the game and launcher. Enter `%APPDATA%` in the Windows File Explorer address bar. Copy the entire save folder for your version, including hidden files, somewhere outside the installation and save folders.
 
-On another PC, restore the backup to the same location under the destination Windows account. If saves already exist, back up both sets separately. Don’t merge or overwrite them. Check progress, drawings and assembly in the game. See `Guide.md` in the full ZIP for details.
+| Demo version | Save folder |
+| --- | --- |
+| 0.1.3 | `WorksInTheory\Demo` |
+| 0.1.2 and earlier | [Find the previous save folder](https://github.com/MikhailTao/Works-in-Theory-Demo/blob/fa13b4ab380f8651ce9cf78a207664be88b40f55/INSTALL.md#backups-and-moving-to-another-pc) |
+
+On your new PC, restore the backup to the path for its version before starting the game for the first time. Put older saves at the old location so the game can migrate them. If saves already exist, back up both sets separately. Don’t merge or overwrite them. Copying the installation folder alone won’t transfer progress.
 
 ### Troubleshooting
 
@@ -82,9 +104,9 @@ On another PC, restore the backup to the same location under the destination Win
 
 Open [GitHub Issues][feedback], sign in and choose a template. Include the version, steps to reproduce, expected result and actual result. You can also open **?** at the bottom right of the main menu, choose **Preview feedback**, review the text and copy it into GitHub before submitting. Copying alone doesn’t send anything.
 
-For example, “In 0.1.2 Sandbox, I searched for LED and cleared the search, but the categories didn’t return.” Hide names, email addresses and file paths in screenshots. Reports are public. Keep saves, logs, tokens and keys private.
+For example, “In 0.1.3 Sandbox, I searched for LED and cleared the search, but the categories didn’t return.” Hide names, email addresses and file paths in screenshots. Reports are public. Keep saves, logs, tokens and keys private.
 
-[download]: https://github.com/MikhailTao/Works-in-Theory-Demo/releases/download/v0.1.2/Works-in-Theory-Demo-0.1.2-win-x64.zip
-[version]: https://github.com/MikhailTao/Works-in-Theory-Demo/releases/tag/v0.1.2
+[download]: https://github.com/MikhailTao/Works-in-Theory-Demo/releases/download/v0.1.3/Works-in-Theory-Demo-0.1.3-win-x64.zip
+[version]: https://github.com/MikhailTao/Works-in-Theory-Demo/releases/tag/v0.1.3
 [releases]: https://github.com/MikhailTao/Works-in-Theory-Demo/releases
 [feedback]: https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose
