@@ -2,40 +2,38 @@
 
 ## 中文
 
-**[直接下载 Windows 64 位完整包（0.1.0）](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/download/v0.1.0/Works-in-Theory-Demo-0.1.0-win-x64.zip)** · [手把手安装教程](https://github.com/MikhailTao/Works-in-Theory-Demo/blob/main/INSTALL.md#中文) · [版本说明与校验值](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/tag/v0.1.0) · [反馈问题](https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose) · [English](#english)
+**[直接下载 Windows 64 位完整包（0.1.1）](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/download/v0.1.1/Works-in-Theory-Demo-0.1.1-win-x64.zip)** · [手把手安装教程](https://github.com/MikhailTao/Works-in-Theory-Demo/blob/main/INSTALL.md#中文) · [版本说明与校验值](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/tag/v0.1.1) · [反馈问题](https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose) · [English](#english)
 
-接好灯板，调试送料机。按下按钮只出一张标签，按住不放也能停下来吗？
+接好回路，点「试运行」点亮灯板。再把自己做的部件装进送料机，试试按住按钮能不能只出一张标签。
 
-把 ZIP 全部解压到可写的新文件夹。**重装或换电脑时，先别启动。** 先看随包 `Guide.md` 的「备份、重装和恢复」。检查 `%APPDATA%\Fogport\BuckLab`。若目录仍在，保留原目录，备份另放，不合并、不覆盖。只有整个目录丢失时，才在游戏和启动器都关闭的情况下，把备份的整个 `BuckLab` 文件夹复制回 `%APPDATA%\Fogport`。
+**首次安装**　把完整 ZIP 全部解压到新的可写文件夹，保留 `versions`，双击 **WorksInTheoryLauncher.exe**。想离线玩，可以暂不开启更新检查。请勿用更新包或 Source code 安装。
 
-双击 **WorksInTheoryLauncher.exe**。如果启动器询问是否检查更新，选「否」会记住离线偏好。已保存偏好时可能不会再询问。若先看到「选择存档」，点「预览」核对进度，再选要用的存档。请保留旁边的 versions 文件夹。更新包和 GitHub 的 Source code 归档都无法代替完整包。
+**从 0.1.0 升级**　保存并关闭游戏和启动器，先备份整个 `%APPDATA%\Fogport\BuckLab`。已开启更新检查时，旧启动器可以更新游戏，但启动器本身不变。若没有提示或想换用新启动器，请将完整包解压到新文件夹。用同一 Windows 账户核对进度，保留备份。换电脑或恢复前请先读随包的 `Guide.md`，不要合并或覆盖已有存档。
 
 直接打开游戏会跳过启动器的文件校验。如果提示文件损坏，请将来自可信来源的完整包重新解压到新文件夹，再运行启动器。不要直接运行游戏来绕过提示。
 
 ### 怎么反馈
 
-1. 在主菜单点「反馈」，写下版本号、操作步骤、预期和实际结果。
-2. 点「预览反馈」，检查后点「复制预览」。**复制不会自动发送。**
-3. 点「打开 GitHub 反馈页」，登录并选择模板，粘贴内容，核对后提交。
+在主菜单右下角点「？」。写下版本、操作步骤、预期和实际结果，点「预览反馈」，检查后点「复制预览」。**复制不会自动发送。** 登录上方反馈页，选择模板，粘贴并提交。
+
+GitHub 反馈页」，登录并选择模板，粘贴内容，核对后提交。
 
 GitHub 反馈公开可见。请隐去个人信息，勿附日志、存档或密钥。没有 GitHub 账号？也可以把文字发给邀请你试玩的人。[查看反馈示例](https://github.com/MikhailTao/Works-in-Theory-Demo/blob/main/INSTALL.md#怎么反馈)
 
 ## English
 
-**[Download the full Windows x64 demo (0.1.0)](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/download/v0.1.0/Works-in-Theory-Demo-0.1.0-win-x64.zip)** · [Step-by-step installation guide](https://github.com/MikhailTao/Works-in-Theory-Demo/blob/main/INSTALL.md#english) · [Release notes and checksums](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/tag/v0.1.0) · [Send feedback](https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose) · [中文](#中文)
+**[Download the full Windows x64 demo (0.1.1)](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/download/v0.1.1/Works-in-Theory-Demo-0.1.1-win-x64.zip)** · [Step-by-step installation guide](https://github.com/MikhailTao/Works-in-Theory-Demo/blob/main/INSTALL.md#english) · [Release notes and checksums](https://github.com/MikhailTao/Works-in-Theory-Demo/releases/tag/v0.1.1) · [Send feedback](https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose) · [中文](#中文)
 
-Wire up the lamp board and tune the feeder to deliver one label per press. Can you make it stop even when you hold the button down?
+Close the circuit and select **Test run** to light the lamp board. Then fit your own parts into a feeder. Can you hold the button down and still get just one label?
 
-Extract the entire ZIP to a new writable folder. **Reinstalling or moving to another PC? Wait before launching.** Read “Back up, reinstall and restore” in the bundled `Guide.md`. Check `%APPDATA%\Fogport\BuckLab`. If it exists, leave it in place. Keep the backup separate without merging or overwriting either folder. Only if the entire folder is missing, keep the game and launcher closed and copy the whole backed-up `BuckLab` folder into `%APPDATA%\Fogport`.
+**First install** Extract the entire full ZIP to a new writable folder. Keep `versions` in place and double-click **WorksInTheoryLauncher.exe**. You can leave update checks off to play offline. Don’t install from the update archive or Source code.
 
-Double-click **WorksInTheoryLauncher.exe**. If asked about updates, choose **No** to stay offline. The launcher remembers your choice and may skip the prompt next time. If **Choose a save** appears, use **Preview** to check your progress before selecting a save. Keep the versions folder beside the launcher. Neither the update ZIP nor GitHub’s Source code archives can replace the full download.
+**Upgrading from 0.1.0?** Save, close the game and launcher, then back up the entire `%APPDATA%\Fogport\BuckLab` folder. With checks enabled, your old launcher can update the game but won’t replace itself. If there’s no prompt or you want the new launcher, extract the full ZIP to a fresh folder. Check your progress under the same Windows account and keep your backup. Before moving to another PC or restoring a backup, read the bundled `Guide.md`. Don’t merge or overwrite existing saves.
 
 Starting the game directly skips the launcher’s file checks. If the launcher reports damaged files, extract the full ZIP from a trusted source into a new folder and run the launcher there. Don’t start the game directly to bypass the warning.
 
 ### How to send feedback
 
-1. Open **Feedback** on the main menu. Include your version, what you tried, what you expected and what happened.
-2. Select **Preview feedback**, review the text, then select **Copy preview**. **Copying doesn’t send your feedback.**
-3. Select **Open GitHub Issues**, sign in and choose a template. Paste your feedback, check it and submit.
+Select **?** at the bottom right of the main menu. Include your version, steps, expected result and actual result. Select **Preview feedback**, review the text and choose **Copy preview**. **Copying doesn’t send anything.** Sign in through the feedback link above, choose a template, paste and submit.
 
 GitHub issues are public. Remove personal details and leave out logs, saves and keys. No GitHub account? Send the text to the person who invited you to play. [See a feedback example](https://github.com/MikhailTao/Works-in-Theory-Demo/blob/main/INSTALL.md#how-to-send-feedback)

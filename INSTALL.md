@@ -2,81 +2,67 @@
 
 ## 中文
 
-### Windows 安装指南
-
-**[直接下载 Windows 64 位完整包（0.1.0）][download]** · [查看所有版本][releases] · [提交反馈][feedback] · [English](#english)
-
-这是便携版。无需 GitHub 账号或单独的安装程序。全部解压后打开启动器即可。
+**[直接下载 Windows 64 位完整包（0.1.1）][download]** · [所有版本][releases] · [提交反馈][feedback] · [English](#english)
 
 ### 第一次玩
 
-1. **下载。** 点上面的「直接下载」。如果浏览器问你保存到哪里，选「下载」文件夹。等文件下载完成。
-2. **找到压缩包。** 在浏览器按 **Ctrl + J**，找到 `Works-in-Theory-Demo-0.1.0-win-x64.zip`，点击旁边的文件夹图标，或选「在文件夹中显示」。
-3. **全部解压。** 右键点击这个 ZIP，选「全部解压缩」或「全部提取」。选一个你可以写入的新文件夹，例如桌面上的 `WorksInTheory`，再点「提取」。不要在压缩包里直接运行，也不要只拖出一个 EXE。
-4. **启动。** 打开刚才解压出的文件夹，双击 **`WorksInTheoryLauncher.exe`**。如果 Windows 隐藏了扩展名，找类型为「应用程序」的 **WorksInTheoryLauncher**。保留旁边的 `versions` 文件夹。
-5. **如果启动器询问是否检查更新**，选「是」会在启动时连接 GitHub，下载前会再问你。选「否」会记住你的选择，以后离线启动。选「取消」则下次再问。如果之前已保存偏好，可能会跳过这一步。
-6. **开始游戏。** 没有旧存档时，通常会直接进入主菜单。如果先看到「选择存档」，可以点「预览」核对进度，再选择要用的存档。在主菜单点「设置」可以调整语言和窗口大小。点「开始游戏」去见小夏，或者点「自由实验」直接动手。玩法和存档说明见解压目录里的 `Guide.md`。
+1. 点上面的下载链接。无需 GitHub 账号。等下载完成，按 **Ctrl + J**，找到 `Works-in-Theory-Demo-0.1.1-win-x64.zip`，点文件夹图标。
+2. 右键点击 ZIP，选「全部解压缩」或「全部提取」。选择一个新的可写文件夹，例如桌面上的 `WorksInTheory-011`，点「提取」。请保留所有文件，包括 `versions` 文件夹。
+3. 打开解压后的文件夹，双击 **`WorksInTheoryLauncher.exe`**。如果看不见扩展名，找类型为「应用程序」的 **WorksInTheoryLauncher**。不要在 ZIP 里直接运行。
+4. 如果游戏里问是否检查更新，开启后从下次用启动器启动时开始检查 GitHub，下载前会再问你。选「暂不开启」可以离线玩。按 **Esc** 只跳过这一次。已经选过的玩家可能看不到这一步。
+5. 如果出现「选择存档」，先预览并核对进度。点「开始工作」去见小夏，或点「继续工作」接着玩。「自由实验」可以直接搭电路。语言、分辨率和窗口模式都在「设置」里。
 
-### 下次怎么玩？
+想从桌面打开？右键启动器，选「显示更多选项」→「发送到」→「桌面快捷方式」。保留原文件的位置。
 
-直接打开同一个启动器。想放到桌面上，可以右键启动器，选「显示更多选项」→「发送到」→「桌面快捷方式」。请把原文件留在解压目录里。
+### 已有 0.1.0
 
-- **找不到启动器？** 回到本页顶部下载完整包。`Works-in-Theory-Windows.zip` 是更新包，`Source code` 是 GitHub 自动生成的归档，两者都不适合第一次安装。
-- **网络连不上？** 选择离线游玩。也可以打开 `versions/1/Works in Theory Demo.exe`，这条路径始终启动随包的 0.1.0。**直接打开会跳过启动器的文件校验。** 如果提示文件损坏，请把可信的完整包重新解压到新文件夹，再运行启动器，别直接打开游戏绕过提示。玩过新版后，建议用启动器回到新版，旧版上的修改不会自动合并。
-- **换电脑或重装？** 保存作品和组合，等保存完成，退出游戏和启动器。按 **Win + R**，输入 `%APPDATA%\Fogport`，按回车。把整个 `BuckLab` 文件夹复制到游戏目录和存档目录以外的安全位置。恢复前请先看 `Guide.md`，避免覆盖现有存档。
-- **遇到拦截或报错？** 不要关闭安全软件。核对下载来源和[发布页][version]上的完整包校验值。也可以[反馈问题][feedback]。反馈公开可见，请遮住姓名、邮箱、文件路径等私人信息。
+1. 先保存图纸和装配，退出游戏和启动器。按 **Win + R**，输入 `%APPDATA%\Fogport`，回车。把整个 `BuckLab` 文件夹复制到游戏和存档目录之外备份。找不到旧进度时先别覆盖任何文件。
+2. 已开启更新检查的玩家可以打开原来的启动器。如果提示有新版本，确认下载，完成后仍从启动器进入。直接打开旧目录里的游戏程序会跳过更新和启动器校验。
+3. 如果没有提示，或者想换用新版启动器，请按上面的步骤将完整包解压到新文件夹。更新游戏不会替换旧启动器，旧启动器仍可能在进入游戏前询问更新。请把快捷方式指向新启动器。
+4. 在同一个 Windows 账户下打开游戏，核对进度和图纸后再处理旧目录。保留备份。不同版本各自保存的改动不会自动合并。换电脑或恢复备份前请读随包的 `Guide.md`，不要把备份直接合并进已有存档。
+
+**打不开？** 首次安装选完整包。`Works-in-Theory-Windows.zip`、`release.json`、`release.sig` 供启动器使用，GitHub 的 Source code 归档不能启动游戏。若提示损坏，请保留安全防护，核对[发布页][version]的 SHA-256，重新下载可信完整包并解压到新文件夹。不要绕过启动器直接运行。
 
 ### 怎么反馈
 
-1. 在主菜单点「反馈」。写下版本号、你做了什么、原本以为会怎样、实际发生了什么。卡在某一步也可以直接说哪里没看懂。
-2. 点「预览反馈」。如果需要删改，点「返回修改」。确认内容后点「复制预览」。
-3. 点「打开 GitHub 反馈页」，登录后选择模板，按提示粘贴内容，检查后提交。**只复制不会发给我们。**
+在主菜单点右下角的 **?** 进入反馈。写下版本、操作步骤、预期和实际结果。点「预览反馈」，检查后点「复制预览」。打开 [GitHub 反馈页][feedback]，登录、选择模板、粘贴并提交。只复制不会发给我们。进不了游戏也能直接用这个链接。没有 GitHub 账号可以把文字发给邀请你试玩的人。
 
-打不开游戏？直接去[反馈页][feedback]。没有 GitHub 账号？把文字发给邀请你试玩的人也可以。
+例如，「0.1.1，我在灯板接好线后点了试运行，灯亮了，但没找到下一步。」也欢迎告诉我们哪条提示让你困惑。
 
-举个例子，「0.1.0，送料机试车。我一直按住按钮，以为只会出一张，结果出了两张。」如果是建议，说说你希望怎么操作就行。
-
-**反馈是公开的。** 截图请先遮住姓名、邮箱和文件路径。不要上传存档、日志、令牌或密钥。
+**反馈公开可见。** 请遮住姓名、邮箱和文件路径。不要上传存档、日志、令牌或密钥。
 
 ## English
 
-### Windows installation guide
-
-**[Download the full Windows x64 demo (0.1.0)][download]** · [All releases][releases] · [Send feedback][feedback] · [中文](#中文)
-
-This is a portable game. You don’t need a GitHub account or a separate installer. Extract all the files and open the launcher.
+**[Download the full Windows x64 demo (0.1.1)][download]** · [All releases][releases] · [Send feedback][feedback] · [中文](#中文)
 
 ### First launch
 
-1. **Download.** Click the download link above. If prompted, save the ZIP to **Downloads**. Wait for the download to finish.
-2. **Find the ZIP.** Press **Ctrl + J** in your browser. Find `Works-in-Theory-Demo-0.1.0-win-x64.zip` and click the folder icon or choose **Show in folder**.
-3. **Extract all files.** Right-click the ZIP and choose **Extract All**. Pick a new folder you can write to, such as `WorksInTheory` on your desktop. Click **Extract**. Keep all the files together. Do not run the game inside the ZIP or extract just the EXE.
-4. **Launch.** Open the extracted folder and double-click **`WorksInTheoryLauncher.exe`**. If Windows hides extensions, look for **WorksInTheoryLauncher** with the type **Application**. Leave the `versions` folder in place.
-5. **If the launcher asks whether to check for updates**, choose **Yes** to check GitHub at startup. It will ask again before downloading. Choose **No** to remember your choice and start offline, or **Cancel** to decide next time. If you have already saved a preference, you may not see this prompt.
-6. **Start playing.** If you have no previous saves, you will usually go straight to the main menu. If **Choose a save** appears first, use **Preview** to check your progress before picking a save. From the main menu, choose **Settings** to change the language or window size. Choose **Start game** to meet Jess or select **Sandbox** to experiment freely. See `Guide.md` in the extracted folder for tips and save instructions.
+1. Use the download link above. You don’t need a GitHub account. Once the download finishes, press **Ctrl + J**, find `Works-in-Theory-Demo-0.1.1-win-x64.zip` and click the folder icon.
+2. Right-click the ZIP, choose **Extract All**, select a new writable folder such as `WorksInTheory-011` on your desktop and click **Extract**. Keep all the files together, including the `versions` folder.
+3. Open the extracted folder and double-click **`WorksInTheoryLauncher.exe`**. If Windows hides extensions, look for **WorksInTheoryLauncher** with the type **Application**. Don’t run it inside the ZIP.
+4. If the game asks about updates, enabling checks lets the launcher contact GitHub from the next launch. It asks before downloading. Choose **Not now** to play offline or press **Esc** to skip this time. You may skip this screen if you’ve chosen before.
+5. If **Choose a save** appears, preview your progress before choosing. Select **Start work** to meet Jess or **Continue work** to pick up where you left off. **Sandbox** takes you straight to the circuit editor. Language, resolution and window mode are in **Settings**.
 
-### Playing again
+Want a desktop shortcut? Right-click the launcher and choose **Show more options** → **Send to** → **Desktop (create shortcut)**. Leave the original file where it is.
 
-Open the same launcher. To make a shortcut, right-click the launcher and select **Show more options** → **Send to** → **Desktop (create shortcut)**. Leave the original in the extracted folder.
+### Upgrading from 0.1.0
 
-- **No launcher?** Use the full download above. The updater uses `Works-in-Theory-Windows.zip`. The GitHub **Source code** archives don’t contain the game.
-- **Offline?** Choose offline play. Opening `versions/1/Works in Theory Demo.exe` directly always starts the bundled 0.1.0. **Opening the game directly skips the file checks.** If the launcher reports damaged files, extract a trusted copy of the full ZIP into a new folder and run the launcher there. Do not bypass the warning by starting the game directly. Use the launcher to return to a newer version. Changes made in an older version won’t merge automatically.
-- **Moving or reinstalling?** Save your work and assemblies, wait for saving to finish, then close the game and launcher. Press **Win + R**, enter `%APPDATA%\Fogport` and press **Enter**. Copy the entire `BuckLab` folder somewhere safe outside the game and save folders. Read `Guide.md` before restoring to avoid overwriting existing saves.
-- **Blocked or stuck?** Keep security protection on. Check the source and the full ZIP checksum on the [release page][version]. [Report a problem][feedback] without posting personal details or file paths. Reports are public.
+1. Save your drawings and assembly, then close the game and launcher. Press **Win + R**, enter `%APPDATA%\Fogport` and press Enter. Back up the entire `BuckLab` folder somewhere outside the game and save folders. If your progress is missing, don’t overwrite anything.
+2. If update checks are on, open your existing launcher. If it offers an update, confirm the download and keep using the launcher. Opening the old game executable directly skips updates and launcher checks.
+3. If there’s no prompt or you want the new launcher, follow the steps above to extract the full ZIP into a new folder. Game updates leave the old launcher in place, so it may still ask about updates before the game opens. Point your shortcut to the new launcher.
+4. Use the same Windows account and check your progress and drawings before removing the old folder. Keep your backup. Edits made in different versions won’t merge automatically. Read the bundled `Guide.md` before moving to another PC or restoring a backup. Don’t merge a backup into existing saves.
+
+**Having trouble?** Use the full ZIP for a first install. The launcher uses `Works-in-Theory-Windows.zip`, `release.json` and `release.sig`. GitHub’s Source code archives don’t contain a playable build. If files appear damaged, keep security protection on, check the SHA-256 on the [release page][version] and extract a fresh trusted full ZIP into a new folder. Don’t bypass the launcher.
 
 ### How to send feedback
 
-1. Open **Feedback** on the main menu. Tell us your version, what you tried, what you expected and what happened. Got stuck? Tell us which step was unclear.
-2. Select **Preview feedback**. Use **Edit draft** for changes, then **Copy preview**.
-3. Choose **Open GitHub Issues**, sign in and pick a template. Paste the details into the form, review them and submit. **Copying the preview alone doesn’t send it to us.**
+Select **?** at the bottom right of the main menu to open feedback. Tell us your version, what you tried, what you expected and what happened. Select **Preview feedback**, review it and choose **Copy preview**. Open [GitHub Issues][feedback], sign in, pick a template, paste the text and submit. Copying alone doesn’t send it to us. You can use the link even if the game won’t start. Without a GitHub account, send your notes to whoever invited you to play.
 
-Can’t start the game? [Open the feedback form][feedback] directly. No GitHub account? Send the text to whoever invited you to play.
+For example, “In 0.1.1 I wired the lamp and clicked Test run. It lit up, but I couldn’t find the next step.” We’d also love to know which hints were confusing.
 
-For example, “In 0.1.0 I held the feeder button down during the trial. I expected one label but got two.” For suggestions, tell us what you’d like to do.
+**Reports are public.** Hide names, email addresses and file paths. Leave out saves, logs, tokens and keys.
 
-**Issues are public.** Hide names, email addresses and file paths in screenshots. Leave out saves, logs, tokens and keys.
-
-[download]: https://github.com/MikhailTao/Works-in-Theory-Demo/releases/download/v0.1.0/Works-in-Theory-Demo-0.1.0-win-x64.zip
+[download]: https://github.com/MikhailTao/Works-in-Theory-Demo/releases/download/v0.1.1/Works-in-Theory-Demo-0.1.1-win-x64.zip
 [releases]: https://github.com/MikhailTao/Works-in-Theory-Demo/releases
-[version]: https://github.com/MikhailTao/Works-in-Theory-Demo/releases/tag/v0.1.0
+[version]: https://github.com/MikhailTao/Works-in-Theory-Demo/releases/tag/v0.1.1
 [feedback]: https://github.com/MikhailTao/Works-in-Theory-Demo/issues/new/choose
